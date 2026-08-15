@@ -1,9 +1,9 @@
 import { Route, Routes } from "react-router-dom";
-import DashboardPage from "../pages/dashboard/DashboardPage";
+import PasswordManagerPage from "../pages/dashboard/PasswordManagerPage";
 export default function DashboardRoutes() {
-    return (
-        <Routes>
-            <Route path="home" element={<DashboardPage />} />
-        </Routes>
-    )
+  return (
+    <Routes>
+      <Route path="home" element={<PasswordManagerPage />} />
+    </Routes>
+  );
 }
