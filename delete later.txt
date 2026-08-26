@@ -1,0 +1,273 @@
+  # SLIDE 1 — TITLE
+
+  ## Freedom as Foundation for Moral Acts
+
+
+  ---
+
+  # SLIDE 2 — LEARNING OBJECTIVES
+
+  * Present Kant’s philosophy on **freedom, morality, justice, and fairness**.
+  * Describe the **principles of morality, justice, and fairness** in Kant’s philosophy.
+  * Explain how **justice and fairness can be applied to taxation in the Philippines**.
+
+  ---
+
+  # SLIDE 3 — IMMANUEL KANT
+
+  * **German philosopher**
+  * One of the central thinkers of the **Enlightenment**
+
+    * Emphasized humanity’s ability to **use reason independently**.
+    * Associated with the Enlightenment motto **“Dare to Know!”**
+  * Born on **April 22, 1724**, in **Königsberg, Prussia**
+
+  ---
+
+  # SLIDE 4 — TITLE
+
+  ## Kant’s Philosophy on Freedom
+
+  ---
+
+  # SLIDE 5
+
+  ## For Kant, Freedom...
+
+  ### Is autonomy
+
+  * Freedom means the ability to **direct one’s actions through reason** rather than being controlled by desires or impulses.
+  * Being free does not simply mean **doing whatever we want**.
+  * Instead, freedom involves using our **own rational judgment** to determine how we should act.
+
+  **Example:**
+
+  ---
+
+  # SLIDE 6
+
+  ## Is compatible with the freedom of others
+
+  * Freedom does not give us unlimited authority to do anything we want.
+  * Our freedom must be **compatible with the equal freedom of others**.
+  * We should exercise our freedom without **unjustly restricting or controlling another person’s freedom**.
+
+  **Example:**
+
+  ---
+
+  # SLIDE 7
+
+  ## Does not require the state do not determine people’s happiness
+
+  * The government should not decide what **happiness or fulfillment means for every individual**.
+  * People should have the autonomy to determine what they consider **good or fulfilling in their own lives**.
+  * Excessive interference can undermine a person's ability to **think and choose for themselves**.
+
+  **Example:**
+
+  ---
+
+  # SLIDE 8 — TITLE
+
+  ## Kant’s Philosophy on Morality
+
+  ---
+
+  # SLIDE 9
+
+  ## For Kant, Morality...  
+
+  ### Is guided by reason and obligation
+
+  * Moral actions should be guided by **reason and moral principles**, rather than merely by desires or impulses.
+  * Moral obligation requires us to act according to **principles that reason recognizes as morally necessary**.
+
+  ### Is grounded in good will
+
+  * Kant considers **good will** to be the only thing that is good without qualification.
+  * Other qualities, such as intelligence or courage, can be used for either **moral or immoral purposes**.
+  * An action has genuine moral worth when it is performed **from duty**, rather than merely because of its consequences or personal inclination.
+
+  ### Includes the dutiful will
+
+  * A dutiful will acts according to moral duty **even when doing so conflicts with personal desires or inclinations**.
+  * This demonstrates that moral action comes from the person’s **rational commitment to moral law**.
+
+  **Example:**
+
+  ---
+
+  # SLIDE 10 — TITLE
+
+  ## Kant’s Philosophy on Perfect and Imperfect Duties
+
+  ---
+
+  # SLIDE 11
+
+  x
+
+  ## Imperfect Duty
+
+  * A moral duty that allows **flexibility in how and when it is fulfilled**.
+  * It requires us to adopt certain moral ends, but does not require us to pursue them at every moment.
+  * Example: **Helping others when reasonably possible.**
+
+  **Example:**
+
+  ---
+
+  # SLIDE 12 — TITLE
+
+  ## Kant’s Philosophy on Categorical and Hypothetical Imperatives
+
+  ---
+
+  # SLIDE 13
+
+  ### Categorical Imperative
+
+  * A moral command that applies **unconditionally**, regardless of our desires or circumstances.
+  * It tells us what we **ought to do simply because it is morally required**.
+
+  ### Hypothetical Imperative
+
+  * A conditional command that applies **if we want to achieve a particular goal**.
+  * It takes the form: **“If you want X, you ought to do Y.”**
+  * Example: If you want to pass an examination, **you should study**.
+
+  ### Their distinction
+
+  * Both involve **reason**, but they serve different purposes.
+  * **Hypothetical imperatives** guide us toward desired goals.
+  * **Categorical imperatives** guide us according to **moral obligation**, regardless of what we desire.
+
+  ---
+
+  # SLIDE 14 — TITLE
+
+  ## Kant’s Philosophy on Universalizability
+
+  ---
+
+  # SLIDE 15
+
+  ## For Kant, Universalizability...
+
+  ### Is based on the maxim of an action
+
+  * A **maxim** is the personal principle or reason behind an action.
+  * Kant asks whether we can **rationally will our maxim to become a universal rule** for everyone.
+  * A moral maxim must therefore be capable of being **consistently applied to everyone**.
+  * The question is not simply whether everyone *could* perform the action, but whether a rational person could **will the principle as a universal law**.
+
+  **Example:**
+
+  ---
+
+  # SLIDE 16 — TITLE
+
+  ## Humanity as an End in Itself
+
+  ---
+
+  # SLIDE 17
+
+  ## For Kant, Humanity...
+
+  ### Must always be treated as an end
+
+  * Rational beings should **never be treated merely as a means** to achieve someone else’s goals.
+  * Each person has their own **rational capacity, choices, and purposes**, which must be respected.
+  * Because rational beings are capable of making their own choices, they must be given **equal moral consideration**.
+  * Therefore, we must respect people as **ends in themselves**, even when they are also involved in helping us achieve our goals.
+
+  **Example:**
+
+  ---
+
+  # SLIDE 18 — TITLE
+
+  ## Kant’s Philosophy on Justice and Fairness
+
+  ---
+
+  # SLIDE 19
+
+  ## For Kant, Justice...
+
+  ### Concerns external actions
+
+  * Justice concerns how a person's **external actions affect the freedom and rights of others**.
+  * It focuses on whether individuals can exercise their freedom **without interfering with the equal freedom of others**.
+
+  ### Concerns interpersonal relationships
+
+  * Justice primarily concerns the **relationship between individuals**.
+  * It is concerned with whether individuals **respect one another’s rights and freedom**, rather than primarily satisfying their desires or needs.
+
+  ### Differs from benevolence and charity
+
+  * **Benevolence and charity** involve voluntarily promoting the welfare of others.
+  * **Justice** concerns the fair and equal rights of individuals to **live and act according to their own choices**.
+  * Therefore, justice is primarily about **respecting equal freedom and rights**, rather than making everyone equally happy.
+
+  **Example:**
+
+  ---
+
+  # SLIDE 20 — TITLE
+
+  ## Justice and Fairness in Philippine Taxation
+
+  ---
+
+  # SLIDE 21
+
+  ## For taxation in the Philippines...
+
+  ### Is based on uniformity and equity
+
+  * Article VI, Section 28 of the **1987 Philippine Constitution** provides that taxation shall be **uniform and equitable**.
+  * This establishes the principle that taxation should be imposed according to **fair and consistent rules**.
+
+  ### Is governed by national and local laws
+
+  * **National Internal Revenue Code (RA 8424)**
+
+    * Provides the primary framework for national taxation.
+  * **TRAIN Law (RA 10963)**
+
+    * Amended provisions of the National Internal Revenue Code.
+  * **Local Government Code (RA 7160)**
+
+    * Provides local government units with authority to impose certain local taxes.
+
+  ### Is connected to Kantian justice
+
+  * Taxation imposes **financial obligations on individuals**.
+  * Because these obligations affect individuals' property and freedom, they can be examined through the principle of **justice and fairness**.
+  * From a Kantian perspective, tax rules should respect individuals as **equals under principles that can be fairly applied to everyone**.
+
+  **Example:**
+
+  ---
+
+  # SLIDE 22 — TITLE
+
+  ## Conclusion
+
+  ---
+
+  # SLIDE 23
+
+  ## Key Takeaways
+
+  * **Freedom** — autonomy means using reason to determine how we should act.
+  * **Morality** — moral actions are grounded in reason, good will, and duty.
+  * **Moral Law** — the categorical imperative requires principles that can apply universally.
+  * **Humanity** — every rational person must be treated as an **end in themselves**, not merely as a means.
+  * **Justice** — requires respect for the **equal freedom and rights of others**.
+  * **Fairness in Taxation** — Philippine taxation is legally guided by **uniformity and equity**, providing a practical context for discussing justice and fairness.
+

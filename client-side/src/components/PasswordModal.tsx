@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { usePassword } from "../hooks/usePassword";
-import "../assets/css/PasswordModalPage.css";
+import "../assets/css/PasswordModal.css";
 interface PasswordModalProps {
   isOpen: boolean;
   onClose: () => void;
@@ -11,15 +11,13 @@ export function PasswordModal({ isOpen, onClose }: PasswordModalProps) {
     setPassword,
     setServiceName,
     editPasswordAndServiceNameToggle,
-    handlePassword,
-    handleServiceName,
-    currentPassword,
-    currentServiceName,
+    handleSubmit,
     serviceNameResultMessage,
     passwordResultMessage,
     password,
     serviceName,
     isSettingPasswordAndServiceName,
+    setIsSettingPasswordAndServiceName,
   } = usePassword();
 
   const overlayRef = useRef<HTMLDivElement>(null);
@@ -42,7 +40,10 @@ export function PasswordModal({ isOpen, onClose }: PasswordModalProps) {
 
   useEffect(() => {
     const handleEscape = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
+      if (e.key === "Escape") {
+        onClose();
+        setIsSettingPasswordAndServiceName(false);
+      }
     };
     if (isOpen) document.addEventListener("keydown", handleEscape);
     return () => document.removeEventListener("keydown", handleEscape);
@@ -53,8 +54,8 @@ export function PasswordModal({ isOpen, onClose }: PasswordModalProps) {
   };
 
   const handleSave = () => {
-    handleServiceName();
-    handlePassword();
+    handleSubmit();
+    onClose();
   };
 
   if (!shouldRender) return null;
@@ -78,11 +79,6 @@ export function PasswordModal({ isOpen, onClose }: PasswordModalProps) {
         </button>
 
         <div className="password-service-container">
-          <div className="current-entry-row">
-            {currentServiceName || "No Service Name"} ||{" "}
-            {currentPassword || "No Password"}
-          </div>
-
           {isSettingPasswordAndServiceName && (
             <div className="modal-form">
               <label htmlFor="serviceName">Service Name</label>

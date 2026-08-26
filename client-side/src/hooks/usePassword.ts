@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { checkPassword } from "../utils/authUtils";
-
+import { usePass } from "../context/passwordContext";
 const MIN_PASSWORD_LENGTH = 12;
 const MIN_PASSWORD_SCORE = 3;
 const MIN_SERVICE_NAME_LENGTH = 3;
@@ -18,12 +18,12 @@ export function usePassword() {
   const [serviceName, setServiceName] = useState<string>("");
   const [isSettingPasswordAndServiceName, setIsSettingPasswordAndServiceName] =
     useState<boolean>(false);
-  const [currentPassword, setCurrentPassword] = useState<string>("");
-  const [currentServiceName, setCurrentServiceName] = useState<string>("");
   const [passwordResultMessage, setPasswordResultMessage] =
     useState<string>("");
   const [serviceNameResultMessage, setServiceNameResultMessage] =
     useState<string>("");
+
+  const { addEntry } = usePass();
 
   useEffect(() => {
     if (password.length > 0) {
@@ -72,21 +72,20 @@ export function usePassword() {
     setServiceNameResultMessage("Service name is valid");
   };
 
-  const handleServiceName = () => {
-    const trimmed = serviceName.trim();
-    if (trimmed.length >= MIN_SERVICE_NAME_LENGTH) {
-      setServiceNameResultMessage("Service name is valid");
-      setCurrentServiceName(trimmed);
-    } else if (trimmed.length === 0) {
+  const handleSubmit = () => {
+    const trimmedService = serviceName.trim();
+
+    if (trimmedService.length === 0) {
       setServiceNameResultMessage("Service name is required");
-    } else {
+      return;
+    }
+    if (trimmedService.length < MIN_SERVICE_NAME_LENGTH) {
       setServiceNameResultMessage(
         `Service name minimum length is ${MIN_SERVICE_NAME_LENGTH}`,
       );
+      return;
     }
-  };
 
-  const handlePassword = () => {
     if (password.trim().length < MIN_PASSWORD_LENGTH) {
       setPasswordResultMessage(
         `Password minimum length is ${MIN_PASSWORD_LENGTH}`,
@@ -95,15 +94,15 @@ export function usePassword() {
     }
 
     const score = checkPassword(password);
-
-    if (score >= MIN_PASSWORD_SCORE) {
-      setPasswordResultMessage("Password is strong and good for checking");
-      setCurrentPassword(password);
-      setIsSettingPasswordAndServiceName(false);
-      setPassword("");
-    } else {
+    if (score < MIN_PASSWORD_SCORE) {
       setPasswordResultMessage(strengthMessages[score] || "Password is weak");
+      return;
     }
+
+    setPasswordResultMessage("Password is strong and good for checking");
+    addEntry(serviceName, password);
+    setIsSettingPasswordAndServiceName(false);
+    setPassword("");
   };
 
   return {
@@ -111,14 +110,12 @@ export function usePassword() {
     setServiceName,
     editPasswordAndServiceNameToggle,
     validatePasswordDynamically,
-    handlePassword,
-    handleServiceName,
-    currentPassword,
-    currentServiceName,
+    handleSubmit,
     serviceNameResultMessage,
     passwordResultMessage,
     password,
     serviceName,
     isSettingPasswordAndServiceName,
+    setIsSettingPasswordAndServiceName,
   };
 }
